@@ -1,24 +1,28 @@
 cff-version: 1.2.0
 title: "LLM VRAM & NVIDIA DGX Spark GB10 Benchmark Dataset"
-message: "If you use this dataset or benchmark telemetry in your research, tool, or documentation, please cite it as below."
+message: "If you use this dataset, HTTP 206 GGUF validation logs, or benchmark telemetry in your research, tool, or documentation, please cite it as below."
 type: dataset
 authors:
   - name: "ShellNav"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-29"
 license: MIT
 url: "https://vram.shellnav.com"
 repository-code: "https://github.com/xiaobaiworld/llm-vram-benchmarks"
 abstract: >-
-  Open machine-readable LLM VRAM and KV-cache dataset containing 33 curated
-  local dense/MoE/hybrid model specifications, 22 GPU and Apple Silicon unified
-  memory hardware profiles, and real idle-hardware NVIDIA DGX Spark GB10
-  llama-bench telemetry published by vram.shellnav.com.
+  Open machine-readable LLM VRAM, KV-cache, and empirical validation dataset
+  containing 33 curated local dense/MoE/hybrid model specifications, 22
+  theoretical GPU/Apple Silicon hardware bandwidth profiles, real idle-hardware
+  NVIDIA DGX Spark GB10 llama-bench telemetry across 7 GGUF models, live 5-model
+  Hugging Face HTTP 206 Range transfer measurements pinned to immutable 40-char
+  commit SHAs, and estimated-vs-measured GPU memory error audits published by
+  vram.shellnav.com.
 keywords:
   - llm
   - vram
   - kv-cache
   - gguf
+  - http-range
   - llama-cpp
   - ollama
   - nvidia-gb10

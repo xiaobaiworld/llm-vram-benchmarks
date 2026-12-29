@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "datasetName": "NVIDIA DGX Spark GB10 7-Model Local LLM Benchmark Dataset (llama.cpp b8211)",
   "siteUrl": "https://vram.shellnav.com",
   "sourceUrl": "https://vram.shellnav.com/gb10-small-model-benchmarks",
@@ -22,13 +22,13 @@
       "denseTg128Toks": 33.47,
       "speedupRatio": 2.35
     },
-    "thermalPowerEnvelope": "50–56°C / 55.5–78.0W across all 7 models"
+    "thermalPowerEnvelope": "50\u201356\u00b0C / 55.5\u201378.0W across all 7 models"
   },
   "environment": {
     "testedDate": "2026-12-28",
-    "window": "2026-12-28 15:44–16:41 (UTC+8)",
+    "window": "2026-12-28 15:44\u201316:41 (UTC+8)",
     "gpu": "NVIDIA GB10 (Blackwell SM 12.1, VMM: yes)",
-    "cpu": "20-core Grace ARM (10× Cortex-X925 + 10× Cortex-A725, aarch64)",
+    "cpu": "20-core Grace ARM (10\u00d7 Cortex-X925 + 10\u00d7 Cortex-A725, aarch64)",
     "memory": "119 GiB Unified LPDDR5X (122,543 MiB total, ~108.5 GiB clean free)",
     "driver": "580.126.09",
     "cuda": "13.0",
@@ -37,7 +37,12 @@
     "engineCommit": "a0ed91a442ea6b013bd42ebc3887a81792eaefa1",
     "primaryCmd": "~/llama.cpp/build/bin/llama-bench -m <model> -p 512 -n 128 -r 3 -ngl 99 -o json",
     "extendedCmd": "~/llama.cpp/build/bin/llama-bench -m <model> -p 2048 -n 128 -r 2 -ngl 99 -o json",
-    "idleBaseline": "38°C · 0% GPU util · 4.78W"
+    "idleBaseline": "38\u00b0C \u00b7 0% GPU util \u00b7 4.78W",
+    "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1, 119 GiB Unified LPDDR5X)",
+    "memoryBandwidthGbps": 273,
+    "runtimeEngine": "llama.cpp",
+    "runtimeBuild": "b8211-a0ed91a44",
+    "cudaVersion": "13.0"
   },
   "modelCount": 7,
   "results": [
@@ -59,7 +64,13 @@
       "cudaPeakGib": 2.45,
       "sysMemDeltaGib": 3.27,
       "peakTempC": 50,
-      "peakPowerW": 55.48
+      "peakPowerW": 55.48,
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-bench"
     },
     {
       "id": "ministral-3-3b-q4_k_m",
@@ -79,7 +90,13 @@
       "cudaPeakGib": 2.72,
       "sysMemDeltaGib": 3.55,
       "peakTempC": 53,
-      "peakPowerW": 68.49
+      "peakPowerW": 68.49,
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-bench"
     },
     {
       "id": "qwen3-coder-30b-a3b-q4_k_m",
@@ -99,7 +116,13 @@
       "cudaPeakGib": 17.86,
       "sysMemDeltaGib": 19,
       "peakTempC": 54,
-      "peakPowerW": 66.42
+      "peakPowerW": 66.42,
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-bench"
     },
     {
       "id": "nemotron-3-nano-30b-a3b-q4_k_m",
@@ -119,7 +142,13 @@
       "cudaPeakGib": 23.24,
       "sysMemDeltaGib": 24.51,
       "peakTempC": 56,
-      "peakPowerW": 76.92
+      "peakPowerW": 76.92,
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-bench"
     },
     {
       "id": "qwen3-4b-q4_k_m",
@@ -139,7 +168,13 @@
       "cudaPeakGib": 3.16,
       "sysMemDeltaGib": 3.99,
       "peakTempC": 54,
-      "peakPowerW": 68.55
+      "peakPowerW": 68.55,
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-bench"
     },
     {
       "id": "nemotron-edge-4b-q4_k_m",
@@ -159,7 +194,13 @@
       "cudaPeakGib": 3.03,
       "sysMemDeltaGib": 3.83,
       "peakTempC": 56,
-      "peakPowerW": 78.01
+      "peakPowerW": 78.01,
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-bench"
     },
     {
       "id": "qwen3.5-9b-q4_k_m",
@@ -179,7 +220,54 @@
       "cudaPeakGib": 5.75,
       "sysMemDeltaGib": 7.08,
       "peakTempC": 56,
-      "peakPowerW": 69.1
+      "peakPowerW": 69.1,
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-bench"
+    }
+  ],
+  "provenancePolicy": "All rows in `results` are physically measured on idle NVIDIA DGX Spark GB10 hardware via llama-bench. Single-turn llama-cli observations are stored separately in `cliObservations`. Theoretical bandwidth-bound hardware specs for non-measured GPUs live strictly in data/hardware-bandwidth-reference.csv.",
+  "cliObservations": [
+    {
+      "id": "qwen3-coder-30b-a3b-q4_k_m-cli",
+      "model": "Qwen3-Coder 30B-A3B Instruct (Q4_K_M)",
+      "file": "Qwen3-Coder-30B-A3B-Instruct-Q4_K_M.gguf",
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-cli",
+      "promptToks": 195.6,
+      "generationToks": 86.0,
+      "cudaModelMib": 17524,
+      "cudaContextMib": 24576,
+      "cudaComputeMib": 792,
+      "cudaSelfTotalMib": 42892,
+      "hostTotalMib": 686,
+      "note": "Single-turn interactive llama-cli run with default large context allocation; kept strictly separate from llama-bench averages."
+    },
+    {
+      "id": "qwen3-4b-q4_k_m-cli",
+      "model": "Qwen3 4B Instruct 2507 (Q4_K_M)",
+      "file": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+      "hardware": "NVIDIA DGX Spark GB10 (Blackwell SM 12.1)",
+      "memoryBandwidthGbps": 273,
+      "runtimeEngine": "llama.cpp",
+      "runtimeBuild": "b8211-a0ed91a44",
+      "cudaVersion": "13.0",
+      "measurementType": "llama-cli",
+      "promptToks": 928.0,
+      "generationToks": 74.0,
+      "cudaModelMib": 2375,
+      "cudaContextMib": 36864,
+      "cudaComputeMib": 794,
+      "cudaSelfTotalMib": 40033,
+      "hostTotalMib": 826,
+      "note": "Single-turn interactive llama-cli run with default large context allocation; kept strictly separate from llama-bench averages."
     }
   ]
 }

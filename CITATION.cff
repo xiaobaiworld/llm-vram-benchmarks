@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "LLM VRAM & NVIDIA DGX Spark GB10 Benchmark Dataset"
+message: "If you use this dataset or benchmark telemetry in your research, tool, or documentation, please cite it as below."
+type: dataset
+authors:
+  - name: "ShellNav"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+url: "https://vram.shellnav.com"
+repository-code: "https://github.com/xiaobaiworld/llm-vram-benchmarks"
+abstract: >-
+  Open machine-readable LLM VRAM and KV-cache dataset containing 33 curated
+  local dense/MoE/hybrid model specifications, 22 GPU and Apple Silicon unified
+  memory hardware profiles, and real idle-hardware NVIDIA DGX Spark GB10
+  llama-bench telemetry published by vram.shellnav.com.
+keywords:
+  - llm
+  - vram
+  - kv-cache
+  - gguf
+  - llama-cpp
+  - ollama
+  - nvidia-gb10
+  - dgx-spark
+  - benchmark
+  - local-llm
